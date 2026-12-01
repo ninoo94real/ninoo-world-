@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Ninoo World!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <header>
+        <div class="top-bar">
+            <h1 class="site-title">Ninoo World!</h1>
+            <img src="image/logo.webp" alt="Website Logo" class="site-logo">
+            <nav>
+            <a href="index.html"
+            data-en="Home"
+            data-fr="Accueil">Home</a>
+            <a href="about.html"
+            data-en="About"
+            data-fr="propos">About</a>
+            <a href="category.html"
+            data-en="Categories"
+            data-fr="Catégories">Categories</a>
+            <a href="contact.html"
+            data-en="Contact"
+            data-fr="Contact">Contact</a>
+        </nav>
+        <div class="language-selector">
+            <label
+            for="language">Language:</label>
+            <select id="language"
+            onchange="changeLanguage()">
+            <option value="en">English</option>
+            <option value="fr">French</option>
+        </select>
+        </div>
+        </div>
+                <h1 data-en="Welcome to Ninoo Connect"
+                data-fr="Bienvenue sur Ninoo Connect"
+                >welcome to Ninoo Connect!</h1>
+                <p>Connecting peoples around the world</p> 
+           
+   </header>
+   <main>
+    <section id="home" class="card">
+         <div class="world-intro">
+            <img src="image/world.jpg" alt="World">
+           <h2>Ninoo, World!</h2>
+        <p>
+            Welcome!!!
+            you can connect with different peoples, from different parts of the world.
+        </p>      
+        </div>
+           
+    </section>
+    <section id="videos" class="card">
+        <h2>Romantic Videos</h2>
+        <div class="video-container">
+            <div class="video-item">
+            <h3>💕💕BESTIE💖💖</h3>
+            <video controls width="100%">
+                <source src="video/video1.mp4"
+                type="video/mp4">
+            </video>
+            </div>
+            <div class="video-item">
+            <h3>💕💕DARLING💖💖</h3>
+            <video controls width="100%">
+                <source src="video/video2.mp4"
+                type="video/mp4">
+            </video>
+            </div>
+        </div>
+    </section>
+</main>
+   <footer>
+        <p>&copy; 2026 ninoo's website</p>
+   </footer>
+   <script src="script.js"></script>
+</body>
+</html>
